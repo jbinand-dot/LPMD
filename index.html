@@ -15,15 +15,76 @@
     />
      <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Kings&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kings&family=Margarine&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css" />
-    <link rel="icon" type="image/x-icon" href="img/M8PatchWhite.ico" />
-    <link rel="apple-touch-icon" href="img/M8PatchWhite.ico" />
+    <link rel="icon" type="image/x-icon" href="img/icone-coeur-feuille.ico" />
+    <link rel="apple-touch-icon" href="img/icone-coeur-feuille.ico" />
     <link rel="manifest" href="manifest.json" />
     <title>Les petits mots doux</title>
-    <script src="script/main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+    <script src="script/main.js" defer></script>
 </head>
 <body>
-    
+    <header class="container-fluid">
+        <div class="row case m-1">
+            <div class="col-1 m-2">
+                <img src="img/icone-coeur-feuille.ico" alt="icoCoeurFeuille">
+            </div>
+            <div class="col-10 text-center m-2 mt-3">
+                <h1>Les Petits Mots Doux</h1>
+            </div>
+        </div>  
+    </header>
+    <nav>
+
+    </nav>
+    <main>
+
+        <div class="container-fluid">
+            <div class="caseP mx-auto mt-4 p-3">
+                <div class="col-12" id="zoneTexte">
+
+                </div>
+            </div>
+            <div class="d-flex justify-content-center gap-3 mt-3">
+                <button type="button" id="btnAfficher" class="btn btn-rose">
+                    <i class="bi bi-eye"></i> Afficher
+                </button>
+                <button type="button" id="btnAjouter" class="btn btn-rose" data-bs-toggle="modal" data-bs-target="#modalAjouter">
+                    <i class="bi bi-plus-circle"></i> Ajouter
+                </button>
+            </div>
+        </div>
+    </main>
+    <footer>
+
+    </footer>
+    <div class="modal fade" id="modalAjouter" tabindex="-1" aria-labelledby="titreModal" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content modal-rose">
+            <div class="modal-header">
+                <h5 class="modal-title" id="titreModal">Ajouter un petit mot doux</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+            </div>
+            <div class="modal-body">
+                <div class="mb-3">
+                    <label for="texteMot" class="form-label">Texte</label>
+                    <textarea id="texteMot" class="form-control" rows="3"></textarea>
+                </div>
+                <div class="mb-3">
+                    <label for="auteurMot" class="form-label">Auteur</label>
+                    <input type="text" id="auteurMot" class="form-control">
+                </div>
+                <div id="erreurAjout" class="text-danger" hidden>Remplis le texte et l'auteur.</div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-rose" data-bs-dismiss="modal">Annuler</button>
+                <button type="button" class="btn btn-rose" id="btnValider">Valider</button>
+            </div>
+        </div>
+    </div>
+</div>
 </body>
 </html>

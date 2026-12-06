@@ -1,0 +1,74 @@
+body{
+    background-image: url(../img/motif-sans-couture-aquarelle-noeuds-fleurs-roses-imprime-main-couleurs-pastel-fond-vacances-papier-peint-pour-fete-saint-valentin-design-decoration-papier-emballage-etc-style-mignon-fille_12861.avif);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    font-family: "Margarine", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+main{
+    min-height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+img{
+    width: 50px;
+}
+
+.case{
+    background-color: #F3CED1;
+    border-radius: 20px;
+    border:4px solid #DDBCB4;
+    color: white;
+}
+
+.caseP{
+    background-color: #F3CED1;
+    border-radius: 20px;
+    border:4px solid #DDBCB4;
+    color: white;
+    text-align: left;
+    width: 400px;
+    max-width: 100%;
+    min-height: 200px;
+    max-height: none;
+}
+
+.btn-rose{
+    background-color: #F3CED1;
+    border: 4px solid #DDBCB4;
+    border-radius: 20px;
+    color: white;
+    font-family: "Margarine", sans-serif;
+}
+
+.btn-rose:hover,
+.btn-rose:focus{
+    background-color: #DDBCB4;
+    border-color: #F3CED1;
+    color: white;
+}
+
+.auteur{
+    text-align: left;
+    font-style: italic;
+    margin-bottom: 0;
+}
+
+.modal-rose{
+    background-color: #F3CED1;
+    border: 4px solid #DDBCB4;
+    border-radius: 20px;
+    color: white;
+}
+
+.modal-rose .modal-header,
+.modal-rose .modal-footer{
+    border-color: #DDBCB4;
+}
