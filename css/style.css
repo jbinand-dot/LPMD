@@ -17,8 +17,15 @@ main{
     align-items: center;
 }
 
-img{
+header img{
     width: 50px;
+    flex-shrink: 0;
+}
+
+h1{
+    font-size: clamp(1.3rem, 6vw, 2.5rem);
+    text-align: center;
+    overflow-wrap: anywhere;
 }
 
 .case{
