@@ -79,3 +79,71 @@ btnValider.addEventListener("click", function () {
     erreurAjout.hidden = true;
     bootstrap.Modal.getInstance(modalElement).hide();
 });
+
+const btnExporter = document.getElementById("btnExporter");
+const btnImporter = document.getElementById("btnImporter");
+const fichierImport = document.getElementById("fichierImport");
+
+// EXPORT : télécharge les mots ajoutés dans un fichier .json
+btnExporter.addEventListener("click", function () {
+    const contenu = JSON.stringify(motsAjoutes, null, 2);
+    const blob = new Blob([contenu], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+
+    const lien = document.createElement("a");
+    lien.href = url;
+    lien.download = "petits-mots-doux.json";
+    lien.click();
+
+    URL.revokeObjectURL(url);
+});
+
+// IMPORT : le bouton ouvre le sélecteur de fichier caché
+btnImporter.addEventListener("click", function () {
+    fichierImport.click();
+});
+
+fichierImport.addEventListener("change", async function () {
+    const fichier = fichierImport.files[0];
+    if (!fichier) return;
+
+    try {
+        const donnees = JSON.parse(await fichier.text());
+
+        if (!Array.isArray(donnees)) {
+            throw new Error("Le fichier doit contenir une liste.");
+        }
+
+        let nbAjoutes = 0;
+
+        donnees.forEach(function (mot) {
+            const valide = mot
+                && typeof mot.texte === "string"
+                && typeof mot.auteur === "string"
+                && mot.texte.trim() !== ""
+                && mot.auteur.trim() !== "";
+
+            if (!valide) return;
+
+            const nouveau = { texte: mot.texte.trim(), auteur: mot.auteur.trim() };
+
+            const dejaPresent = motsDoux.some(function (m) {
+                return m.texte === nouveau.texte && m.auteur === nouveau.auteur;
+            });
+
+            if (!dejaPresent) {
+                motsDoux.push(nouveau);
+                motsAjoutes.push(nouveau);
+                nbAjoutes++;
+            }
+        });
+
+        sauvegarderMotsAjoutes(motsAjoutes);
+        alert(nbAjoutes + " nouveau(x) mot(s) importé(s).");
+    } catch (erreur) {
+        alert("Import impossible : fichier JSON invalide.");
+    }
+
+    // Permet de réimporter le même fichier ensuite
+    fichierImport.value = "";
+});

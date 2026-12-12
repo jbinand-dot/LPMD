@@ -55,8 +55,17 @@
         </div>
     </main>
     <footer>
-
+        <div class="d-flex justify-content-center flex-wrap gap-3 mt-3">
+            <button type="button" id="btnExporter" class="btn btn-rose">
+                <i class="bi bi-download"></i> Exporter
+            </button>
+            <button type="button" id="btnImporter" class="btn btn-rose">
+                <i class="bi bi-upload"></i> Importer
+                </button>
+            <input type="file" id="fichierImport" accept=".json,application/json" hidden>
+        </div>
     </footer>
+    
     <div class="modal fade" id="modalAjouter" tabindex="-1" aria-labelledby="titreModal" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
         <div class="modal-content modal-rose">
