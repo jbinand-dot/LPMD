@@ -1,8 +1,14 @@
 // Mots de départ (toujours présents)
 const motsParDefaut = [
-    { texte: "Tu es la plus belle chose qui me soit arrivée.", auteur: "Justin" },
-    { texte: "Chaque jour avec toi est un petit bonheur.", auteur: "Maman" },
-    { texte: "Je pense à toi, et ça me fait sourire.", auteur: "Papa" }
+    { texte: "« Croyez en vos rêves et ils se réaliseront peut-être. Croyez en vous, et ils se réaliseront sûrement. »", auteur: "Martin Luther King" },
+    { texte: "« Tous nos rêves peuvent devenir réalité, encore faut-il avoir le courage de les poursuivre. »", auteur: "Walt Disney" },
+    { texte: "« Les contes de fées ne révèlent pas aux enfants que les dragons existent, les enfants le savent déjà ; ils révèlent qu'on peut tuer ces dragons. »", auteur: "G. K. Chesterton" },
+    { texte: "tu es une des femmes les plus forte que je connaisse mais forte ne veut pas dire que tu n'as pas le droit d'être sensible", auteur: "Le meilleur des frères :)" },
+    { texte: "tout le monde a le droit de se tromper le tout ces de savoir quand pour ne pas refaire l'erreur", auteur: "Le meilleur des frères :)" },
+    { texte: "je serai toujours sur ta froite pour t'épauler si je n'y suis pas crie fort j'étais occuper a draguer", auteur: "Le meilleur des frères :)" },
+    { texte: "la communication c'est la clé a tous les probléme bon une bonne claque aussi mais bon on commence par discuter (cordialement vtf)", auteur: "Le meilleur des frères :)" },
+    { texte: "« Il ne faut jamais prendre les gens pour des cons, mais il ne faut pas oublier qu’ils le sont. »", auteur: "les Iconnus(papa ours/juju)" },
+    { texte: "prouttttttttttttttt", auteur: "Le meilleur des frères :)" }
 ];
 
 const CLE_STOCKAGE = "petitsMotsDoux";
