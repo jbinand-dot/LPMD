@@ -8,7 +8,19 @@ const motsParDefaut = [
     { texte: "je serai toujours sur ta froite pour t'épauler si je n'y suis pas crie fort j'étais occuper a draguer", auteur: "Le meilleur des frères :)" },
     { texte: "la communication c'est la clé a tous les probléme bon une bonne claque aussi mais bon on commence par discuter (cordialement vtf)", auteur: "Le meilleur des frères :)" },
     { texte: "« Il ne faut jamais prendre les gens pour des cons, mais il ne faut pas oublier qu’ils le sont. »", auteur: "les Iconnus(papa ours/juju)" },
-    { texte: "prouttttttttttttttt", auteur: "Le meilleur des frères :)" }
+    { texte: "prouttttttttttttttt", auteur: "Le meilleur des frères :)" },
+    { texte: "« S’il n’y a pas de solution, c’est qu’il n’y a pas de problème »", auteur: "Jacques Rouxel(juju)" },
+    { texte: "concentre-toi sur ce que tu peux contrôler et le reste suivra", auteur: "Le meilleur des frères :)" },
+    { texte: "« Écoute Bernard, j'crois que toi et moi, on a un peu le même problème. C'est-à-dire qu'on peut pas vraiment tout miser sur notre physique, surtout toi. Alors si je peux me permettre de te donner un conseil, c'est : oublie que t'as aucune chance, vas-y fonce ! On sait jamais, sur un malentendu ça peut marcher ! »", auteur: "Les Bronzés font du ski(juju)" },
+    { texte: "ohhhhhh fille bien aimé mon copain nous être amis tous ensemble ;)", auteur: "Nino Arial(juju)" },
+    { texte: "ohhhhhhhh jolie photo couleurs pouffff liker", auteur: "Nino Arial(juju)" },
+    { texte: "", auteur: "" },
+    { texte: "", auteur: "" },
+    { texte: "", auteur: "" },
+    { texte: "", auteur: "" },
+    { texte: "", auteur: "" },
+    { texte: "", auteur: "" },
+    { texte: "", auteur: "" }
 ];
 
 const CLE_STOCKAGE = "petitsMotsDoux";
