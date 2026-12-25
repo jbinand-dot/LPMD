@@ -15,12 +15,7 @@ const motsParDefaut = [
     { texte: "ohhhhhh fille bien aimé mon copain nous être amis tous ensemble ;)", auteur: "Nino Arial(juju)" },
     { texte: "ohhhhhhhh jolie photo couleurs pouffff liker", auteur: "Nino Arial(juju)" },
     { texte: "je ne jugerai jamais ta partie obscure car la mienne a failli m'emporter moi aussi", auteur: "Le meilleur des frères :)" },
-    { texte: "pour qu'on soit clair... quand je demande comment ça va? c'est que je veux entendre la version longue", auteur: "Le meilleur des frères :)" },
-    { texte: "", auteur: "" },
-    { texte: "", auteur: "" },
-    { texte: "", auteur: "" },
-    { texte: "", auteur: "" },
-    { texte: "", auteur: "" }
+    { texte: "pour qu'on soit clair... quand je demande comment ça va? c'est que je veux entendre la version longue", auteur: "Le meilleur des frères :)" }
 ];
 
 const CLE_STOCKAGE = "petitsMotsDoux";
